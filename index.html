@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exportações, Importações e Balança Comercial</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/map/js/world.js"></script>
+  <style>
+    body {
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 50% 50%;
+      height: 100vh;
+    }
+    .chart {
+      border: 1px solid #ddd;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div id="map-exp" class="chart"></div>
+  <div id="map-imp" class="chart"></div>
+  <div id="map-bal" class="chart"></div>
+
+  <div id="chart-exp" class="chart"></div>
+  <div id="chart-imp" class="chart"></div>
+  <div id="chart-bal" class="chart"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
